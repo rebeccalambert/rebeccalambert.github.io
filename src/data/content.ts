@@ -74,7 +74,7 @@ export const projects: Project[] = [
       'A tool-using LLM agent that answers contract questions and cites the clauses it relied on. An eval suite fails any citation to a clause the agent never opened, and the agent must decline questions the contracts do not cover.',
     stack: 'TypeScript, Anthropic API, SQLite',
     repoUrl: 'https://github.com/rebeccalambert/clausecheck',
-    note: 'No live demo yet.',
+    note: 'No live demo.',
   },
   {
     name: 'Daily Tracker',
@@ -91,7 +91,7 @@ export const projects: Project[] = [
       'A video streaming app organized by category. Built as a bootcamp project at App Academy (2019).',
     stack: 'Ruby on Rails, JavaScript, React/Redux',
     repoUrl: 'https://github.com/rebeccalambert/Rainflix',
-    demoDisabledReason: 'Demo offline — see code',
+    demoDisabledReason: 'Demo offline',
     screenshot: { src: '/images/rainflix.webp', alt: 'Screenshot of the RainFlix category browsing page', width: 800, height: 494 },
   },
 ];
