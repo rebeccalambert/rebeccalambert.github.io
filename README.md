@@ -26,7 +26,9 @@ Lighthouse (live site, desktop): Performance 95, Accessibility 100, Best Practic
 
 A **Play mode** toggle in the header swaps the résumé for an interactive version of the same content, styled as a notification feed. It uses only the facts already on the classic page; nothing is added or changed.
 
-<!-- TODO: add a short GIF of Play mode here, e.g. ![Play mode](docs/play-mode.gif) -->
+[![Play mode walkthrough (27-second video)](https://cdn.loom.com/sessions/thumbnails/f04e37a3eacf4cc2ba64a77cd9abbeb2-8b8ce8a430768fde.gif)](https://www.loom.com/share/f04e37a3eacf4cc2ba64a77cd9abbeb2)
+
+[Watch the Play mode walkthrough on Loom](https://www.loom.com/share/f04e37a3eacf4cc2ba64a77cd9abbeb2) (27 seconds).
 
 What it does, and the GSAP features behind each part:
 
